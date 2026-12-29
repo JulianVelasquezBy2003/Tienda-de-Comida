@@ -1,0 +1,25 @@
+/* animaciones */
+.entra{animation:entra .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes entra{from{opacity:0;transform:translateY(24px)}}
+.luces circle{animation:luz 2.8s ease-in-out infinite alternate}
+.luces circle:nth-child(2n){animation-delay:-1.4s}
+.luces circle:nth-child(3n){animation-delay:-.7s}
+@keyframes luz{to{opacity:.55}}
+@keyframes humo{20%{opacity:1}to{transform:translateY(-70vh) scale(2.2);opacity:0}}
+@keyframes vaiven{from{transform:rotate(-6deg)}to{transform:rotate(7deg)}}
+.js .rv{transition:opacity .6s ease var(--d,0s),transform .9s cubic-bezier(.2,1.3,.35,1) var(--d,0s),clip-path .9s cubic-bezier(.7,0,.2,1) var(--d,0s)}
+.js [data-anim=cortina]{clip-path:inset(0 100% -10% 0);transform:translateX(-24px)}
+.js [data-anim=giro]{opacity:0;transform:perspective(700px) rotateX(-75deg);transform-origin:top}
+.js [data-anim=izq]{opacity:0;transform:translateX(-70px) rotate(-2deg)}
+.js [data-anim=der]{opacity:0;transform:translateX(70px) rotate(2deg)}
+.js [data-anim=zoom]{opacity:0;transform:scale(.6) rotate(-6deg)}
+.js .rv.in{opacity:1;transform:none;clip-path:inset(-10% -10% -10% 0)}
+@keyframes ascua{to{background-position:-200% 0}}
+@keyframes flama{from{transform:scale(1) rotate(-7deg)}to{transform:scale(1.08,1.15) rotate(7deg)}}
+@keyframes chispa{20%{opacity:1}to{opacity:0;transform:translateY(-22px)}}
+@keyframes sube{15%{opacity:.45}to{opacity:0;transform:translate(26px,-46px) scale(2.2)}}
+@media (prefers-reduced-motion:reduce) {
+  .js .rv{opacity:1;transform:none;clip-path:none}
+}
+@keyframes cinta{to{transform:translateX(-50%)}}
+.fuera *,.fuera *::after{animation-play-state:paused!important}

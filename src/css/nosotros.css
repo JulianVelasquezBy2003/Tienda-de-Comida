@@ -1,0 +1,20 @@
+/* nosotros */
+.nosotros .wrap{display:grid;gap:36px}
+.nosotros p{max-width:60ch;margin-bottom:14px}
+.pilares{list-style:none;display:grid;gap:14px}
+.pilares li{background:var(--papel);border:1px solid #d9c7a5;border-left:6px solid var(--hoja2);border-radius:4px 16px 16px 4px;padding:18px 20px}
+@media (min-width:600px) {
+  .pilares{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:900px) {
+  .nosotros .wrap{grid-template-columns:1.2fr 1fr;align-items:start}
+  .pilares{grid-template-columns:1fr}
+}
+.nosotros{background-image:url(../assets/img/patron-madera.svg),radial-gradient(circle at 85% 90%,#e0a23a33,transparent 55%)}
+@media (max-width:599px) {
+  .nosotros p{margin-bottom:8px;font-size:.94rem;line-height:1.42}
+  .nosotros .wrap{gap:12px;grid-template-columns:minmax(0,1fr)}
+  .pilares{gap:8px}
+  .pilares li{padding:8px 14px}
+  .pilares p{font-size:.9rem;line-height:1.35}
+}

@@ -1,0 +1,25 @@
+/* footer */
+footer{color:var(--crema);font-size:.95rem}
+.pie{position:relative;overflow:hidden;padding:72px 0 28px;background:#16251c repeating-linear-gradient(90deg,transparent 0 118px,#0002 118px 121px);border-top:8px solid var(--madera)}
+.pie .guirnalda{background-image:url(../assets/img/guirnalda-clara.svg)}
+.pie-portada{text-align:center;display:flex;flex-direction:column;align-items:center}
+.pie .kicker{color:var(--mostaza)}
+.pie h2{max-width:18ch;margin:6px 0 22px}
+.pie-escena{width:min(520px,100%);height:auto;margin-top:12px}
+.pie-cols{display:grid;grid-template-columns:1fr 1fr;gap:28px 20px;padding:32px 0;border-block:1px dashed #f4ead744}
+.pie-cols>div:first-child{grid-column:1/-1}
+.pie-cols h3{color:var(--mostaza);font-size:1.1rem;margin-bottom:10px}
+.pie-cols p{margin-bottom:8px}
+.pie nav.pie-nav,.js .pie nav.pie-nav{display:flex;flex-direction:column;align-items:flex-start;gap:0;position:static;visibility:visible;clip-path:none;padding:0;width:auto;background:none;overflow:visible}
+.pie nav.pie-nav a,.js .pie nav.pie-nav a{opacity:1;transform:none;font:500 1rem/1.4 Karla,system-ui,sans-serif;margin:0;padding:7px 0;border:0;isolation:auto}
+.pie nav.pie-nav a::before{content:none}
+.pie-fin{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:18px;font-size:.85rem}
+.pie-fin a{color:var(--mostaza);font-weight:700;text-decoration:none;min-height:32px}
+.pie-fuego{transform-origin:114px 132px;animation:flama .5s ease-in-out infinite alternate}
+.pie-humo circle{opacity:0;transform-box:fill-box;transform-origin:center;animation:sube 4.5s ease-out infinite}
+.pie-humo circle:nth-child(2){animation-delay:1.5s}
+.pie-humo circle:nth-child(3){animation-delay:3s}
+@media (min-width:760px) {
+  .pie-cols{grid-template-columns:1.4fr 1fr 1fr 1fr}
+  .pie-cols>div:first-child{grid-column:auto}
+}

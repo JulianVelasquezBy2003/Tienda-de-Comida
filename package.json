@@ -1,0 +1,15 @@
+{
+  "name": "patio-brasa-landing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "serve src",
+    "build": "node scripts/build.mjs",
+    "preview": "serve dist"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "html-minifier-terser": "^7.2.0",
+    "serve": "^14.2.0"
+  }
+}
